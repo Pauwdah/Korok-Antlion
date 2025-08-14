@@ -31,7 +31,7 @@ namespace KorokAntLion.Patches
         {
             KorokAntLionPlugin.Log.LogInfo("MainMenuPatch...");
 
-            KorokAntLionComponent.LoadAssetBundles();
+            KorokAntLionComponent.LoadAssetBundle();
 
             LoadAudioClips();
 
@@ -101,7 +101,7 @@ namespace KorokAntLion.Patches
         public static void LoadAudioClips()
         {
             string[] new_sounds = new string[] { 
-                "Audio\\Antlion\\1.ogg" 
+                "1.ogg" 
             };
 
             AudioClip new_clip = AudioClip.Create("YAHAHA", 44100 * 2, 1, 44100, true);

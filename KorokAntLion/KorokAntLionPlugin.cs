@@ -18,7 +18,7 @@ namespace KorokAntLion
         // Mod specific details. MyGUID should be unique, and follow the reverse domain pattern
 
         private const string MyGUID = "com.pauwdah.KorokAntLion";
-        public const string PluginName = "KorokAntLion";
+        public const string PluginName = "Pauwdah-KorokAntLion";
         private const string VersionString = "1.0.0"; 
 
         private static readonly Harmony Harmony = new Harmony(MyGUID);

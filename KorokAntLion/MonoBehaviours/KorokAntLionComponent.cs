@@ -17,9 +17,9 @@ namespace KorokAntLion.MonoBehaviours
         public static Shader shader;
 
 
-        public static void LoadAssetBundles()
+        public static void LoadAssetBundle()
         {
-            string asset_path = Path.Combine(Paths.PluginPath, KorokAntLionPlugin.PluginName, "AssetBundles");
+            string asset_path = Path.Combine(Paths.PluginPath, KorokAntLionPlugin.PluginName);
             KorokAntLionPlugin.Log.LogInfo("MainMenuPatch: " + asset_path);
 
             AssetBundle bundle = AssetBundle.LoadFromFile(Path.Combine(asset_path, "yahaha"));
@@ -42,8 +42,6 @@ namespace KorokAntLion.MonoBehaviours
                         KorokAntLionPlugin.Log.LogInfo("Bundle contains: " + name);
                     return;
                 }
-
-
 
                 shader = Shader.Find("W/Character");   // "GD/FoliageGD"
                 if (shader == null)
